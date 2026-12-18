@@ -1,0 +1,6 @@
+{
+  "name": "Runlog",
+  "description": "Full-stack MERN incident, post-incident action item, service catalog, and runbook tracker for engineering teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
